@@ -1,2 +1,7 @@
-hello 
+<<<<<<< HEAD
+hi 
 good morning
+=======
+hi 
+good morning
+>>>>>>> fb1
